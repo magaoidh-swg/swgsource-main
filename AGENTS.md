@@ -21,5 +21,5 @@ server's logs, before an issue is closed.
 Keep this fork close to upstream: move the submodule pins, and nothing else, unless a build
 needs it. Game-side changes go in the `swgsource-*` forks, each as the smallest possible diff.
 Agent skills for SWG Source servers are in
-[magaoidh-swg/swg-server-skills](https://github.com/magaoidh-swg/swg-server-skills) (plugin
+[magaoidh-swg/swg-agent-skills](https://github.com/magaoidh-swg/swg-agent-skills) (plugin
 `swg-source`).
