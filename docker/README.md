@@ -4,6 +4,7 @@ The quickest way to get a 64-bit SWG Source server running. Two containers:
 
 - **oracle**: Oracle Database Free 23, with the data kept in a Docker volume.
 - **swg**: the whole 64-bit server cluster (login, game, chat), compiled from this repository's `master`.
+- Compose sets the build argument `SWG_MAIN_REPO` to this fork, so a build of this folder clones this repository; set `SWG_MAIN_REF=magaoidh` to build the fork's branch.
 
 You don't need to install Oracle, Java, CMake or a compiler yourself. Everything is built inside the image.
 
