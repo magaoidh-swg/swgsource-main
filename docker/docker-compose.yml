@@ -23,6 +23,7 @@ services:
       context: .
       args:
         MAKE_JOBS: ${MAKE_JOBS:-8}
+        SWG_MAIN_REPO: https://github.com/magaoidh-swg/swgsource-main.git
         SWG_MAIN_REF: ${SWG_MAIN_REF:-master}
     depends_on:
       oracle:
